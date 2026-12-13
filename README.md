@@ -1,4 +1,8 @@
-# Website Vulnerability Checker
+# ArgusAI
+
+> 🏆 **IBM Hackathon project.** ArgusAI was built as my challenge submission for
+> the IBM hackathon, developed with IBM Bob. It was selected as one of the
+> **8 finalist projects presented to the judges**.
 
 A monorepo web application that lets any user submit a URL and receive a structured
 vulnerability report. A multi-agent LangGraph pipeline backed by a locally-running
