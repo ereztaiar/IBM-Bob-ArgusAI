@@ -68,8 +68,8 @@ backend + rag also call:
 ### 1. Clone and configure
 
 ```bash
-git clone git@github.com:ereztaiar/IBM-Bob-challange.git
-cd IBM-Bob-challange
+git clone https://github.com/ereztaiar/IBM-Bob-ArgusAI.git
+cd IBM-Bob-ArgusAI
 
 # Copy the example env file and set your own secrets
 cp .env.example .env
